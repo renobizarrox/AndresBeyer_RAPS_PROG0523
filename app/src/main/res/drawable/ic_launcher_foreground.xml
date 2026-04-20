@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sombra de la píldora -->
+    <path
+        android:pathData="M35,45 L73,45 C81.284,45 88,51.716 88,60 C88,68.284 81.284,75 73,75 L35,75 C26.716,75 20,68.284 20,60 C20,51.716 26.716,45 35,45 Z"
+        android:fillColor="#22000000" />
+
+    <!-- Parte izquierda de la píldora (azul/medicinal) -->
+    <path
+        android:pathData="M35,42 L54,42 L54,72 L35,72 C26.716,72 20,65.284 20,57 C20,48.716 26.716,42 35,42 Z"
+        android:fillColor="#2196F3" />
+
+    <!-- Parte derecha de la píldora (blanca) -->
+    <path
+        android:pathData="M54,42 L73,42 C81.284,42 88,48.716 88,57 C88,65.284 81.284,72 73,72 L54,72 L54,42 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Línea divisoria central sutil -->
+    <path
+        android:pathData="M54,42 L54,72"
+        android:strokeWidth="1"
+        android:strokeColor="#DDDDDD" />
+
+    <!-- Brillo en la parte superior -->
+    <path
+        android:pathData="M35,46 L73,46"
+        android:strokeWidth="2"
+        android:strokeColor="#40FFFFFF"
+        android:strokeLineCap="round" />
+
+</vector>
